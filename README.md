@@ -104,13 +104,6 @@ I am a **Python developer** with a curious mind and a soft spot for good design.
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="Section divider"></p>
 
-<h2 align="center">🚀 Featured Projects</h2>
-
-<p align="center">
-<img width="49%" src="./assets/project-placeholder.svg" alt="Project slot one, coming soon">
-<img width="49%" src="./assets/project-placeholder.svg" alt="Project slot two, coming soon">
-</p>
-
 <!-- PROJECT TEMPLATE: copy, fill in and move outside this comment.
 
 ### Project Name
