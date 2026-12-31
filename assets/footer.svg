@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="Code, Learn, Create, Repeat">
+<title>Code, Learn, Create, Repeat</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#bb9af7"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient></defs>
+<clipPath id="c"><rect width="1200" height="160" rx="18"/></clipPath><g clip-path="url(#c)"><rect width="1200" height="160" fill="#1a1b27"/><path d="M0 45 q150 -35 300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 V160 H0 Z" fill="#bb9af7" opacity="0.22"><animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="11s" repeatCount="indefinite"/></path><path d="M0 60 q150 -28 300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 V160 H0 Z" fill="#7aa2f7" opacity="0.25"><animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="7s" repeatCount="indefinite"/></path><text x="600" y="120" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#c0caf5">Code • Learn • Create • Repeat</text></g>
+</svg>

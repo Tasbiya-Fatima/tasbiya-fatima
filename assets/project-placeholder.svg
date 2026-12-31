@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-label="Project coming soon">
+<title>Project coming soon</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#bb9af7"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient></defs>
+<rect x="2" y="2" width="556" height="236" rx="16" fill="#1a1b27" stroke="url(#g)" stroke-width="2" stroke-dasharray="10 8"><animate attributeName="stroke-dashoffset" from="36" to="0" dur="2s" repeatCount="indefinite"/></rect><text x="280" y="108" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="40" fill="#7aa2f7">&lt;/&gt;</text><text x="280" y="155" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#c0caf5">Project slot</text><text x="280" y="188" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9aa5ce">Coming soon</text>
+</svg>
