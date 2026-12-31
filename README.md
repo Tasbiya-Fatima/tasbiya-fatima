@@ -104,6 +104,47 @@ I am a **Python developer** with a curious mind and a soft spot for good design.
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="Section divider"></p>
 
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
+<tr>
+<td valign="top" width="50%">
+<h3 align="center"><a href="https://github.com/Tasbiya-Fatima/DaemonOne">🛰️ DaemonONE</a></h3>
+<p>A local-first, peer-to-peer coordination tool for developers with several machines. A small daemon on each one discovers the others on the LAN, keeps a searchable local registry of what lives where, and runs only pre-approved tasks on trusted devices.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/Tokio-565f89?style=flat-square" alt="Tokio">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/Ratatui-9d7cd8?style=flat-square" alt="Ratatui">
+</p>
+<p align="center"><a href="https://github.com/Tasbiya-Fatima/DaemonOne">View repository</a></p>
+</td>
+<td valign="top" width="50%">
+<h3 align="center"><a href="https://github.com/Tasbiya-Fatima/Hand_Gesture_Control">✋ Hand Gesture Control</a></h3>
+<p>Control apps and websites on Windows with hand gestures seen through a webcam. It counts raised fingers on both hands, with stability checks and a cooldown to avoid false triggers.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/MediaPipe-7aa2f7?style=flat-square" alt="MediaPipe">
+</p>
+<p align="center"><a href="https://github.com/Tasbiya-Fatima/Hand_Gesture_Control">View repository</a></p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+<h3 align="center"><a href="https://github.com/Tasbiya-Fatima/movie_recommendation">🎬 Movie Recommendation System</a></h3>
+<p>A content-based recommender that suggests similar movies from their overview, genres and tagline, using text preprocessing, TF-IDF and cosine similarity.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="Scikit-learn">
+<img src="https://img.shields.io/badge/NLTK-565f89?style=flat-square" alt="NLTK">
+</p>
+<p align="center"><a href="https://github.com/Tasbiya-Fatima/movie_recommendation">View repository</a></p>
+</td>
+</tr>
+</table>
+
 <!-- PROJECT TEMPLATE: copy, fill in and move outside this comment.
 
 ### Project Name
@@ -114,8 +155,6 @@ One or two lines on what it does and why you built it.
 [Repository](REPOSITORY_URL) · [Live Demo](DEMO_URL)
 
 -->
-
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="Section divider"></p>
 
 <h2 align="center">🌱 Current Learning Journey</h2>
 
@@ -140,11 +179,9 @@ One or two lines on what it does and why you built it.
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-<a href="https://github.com/tasbiya-fatima"><img src="[https://img.shields.io/badge/GitHub-24283b?style=for-the-badge&amp];logo=github&amp;logoColor=white" alt="GitHub"></a>
-<!-- Replace each placeholder badge below with a real link. See SETUP.md -->
-<img src="https://img.shields.io/badge/LinkedIn%3A_add_link-565f89?style=for-the-badge" alt="LinkedIn placeholder">
-<img src="https://img.shields.io/badge/Email%3A_add_address-565f89?style=for-the-badge" alt="Email placeholder">
-<img src="https://img.shields.io/badge/Portfolio%3A_add_link-565f89?style=for-the-badge" alt="Portfolio placeholder">
+<a href="https://github.com/tasbiya-fatima"><img src="https://img.shields.io/badge/GitHub-24283b?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/tasbiya-fatima-shaikh-146450307/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://portfolio-two-teal-r1stl4lvhp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7aa2f7?style=for-the-badge" alt="Portfolio"></a>
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="Section divider"></p>
