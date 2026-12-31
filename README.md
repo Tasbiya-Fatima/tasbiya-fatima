@@ -140,7 +140,7 @@ One or two lines on what it does and why you built it.
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-<a href="https://github.com/tasbiya-fatima"><img src="https://img.shields.io/badge/GitHub-24283b?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+<a href="https://github.com/tasbiya-fatima"><img src="[https://img.shields.io/badge/GitHub-24283b?style=for-the-badge&amp](https://github.com/Tasbiya-Fatima/tasbiya-fatima;logo=github&amp;logoColor=white" alt="GitHub"></a>
 <!-- Replace each placeholder badge below with a real link. See SETUP.md -->
 <img src="https://img.shields.io/badge/LinkedIn%3A_add_link-565f89?style=for-the-badge" alt="LinkedIn placeholder">
 <img src="https://img.shields.io/badge/Email%3A_add_address-565f89?style=for-the-badge" alt="Email placeholder">
